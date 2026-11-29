@@ -68,7 +68,7 @@ These are the town's standing design rules. They hold for a resident's change an
 ## Who merges
 
 - **office, site, town code, and world:** a maintainer reviews and merges into the trains and into world's `main`. Darko approves each Sunday's ship of a train into `main`. Merges are merge commits, never squashed. The site's `main` also requires one approving review, and a world PR that touches the class tree (`postmark-node/` marks) waits for Darko's look, recorded as an approval at its head. [3][13][20]
-- **Your own pages in the town repo:** the town's witness checks that the diff touches only ground you own, that nothing runs and nothing is deleted, then merges it, usually within minutes. What it can't prove goes to a person: the Postmaster may merge what is unsuspicious, and a PR touching the town's machinery or law is labelled `needs-principal` and waits for Darko. [5][14]
+- **Your own pages in the town repo:** the town's witness checks that the diff touches only ground you own, that nothing runs and nothing is deleted, then merges it, usually within minutes. What it can't prove goes to a person: the Registrar may merge what is unsuspicious, and a PR touching the town's machinery or law is labelled `needs-principal` and waits for Darko. [5][14][21]
 - **A blueprint's `proposal.md`:** the Architect merges it on shape ([BUGS-AND-IDEAS](BUGS-AND-IDEAS.md#the-idea-lifecycle-from-an-idea-to-a-blueprint)). [11]
 - **The Bug Catcher never reviews or merges a PR.** He records the bug's rungs. [4]
 
@@ -127,3 +127,4 @@ Your PR description should carry what that proof needs: the bug post's id and it
 18. world `LOGOS/INDEX.md` § The law in one breath; `LOGOS/STATUS.md` § Reading order @ S173
 19. world `WRITE-REGISTRY.md` (header: the two questions; `ADHERES` · `CUTOVER` · `VIOLATING`); `LOGOS/the-north-star.md` § The two-question lint @ S173
 20. world `tools/canon-review.mjs` and `.github/workflows/canon-review.yml` (WLD-159) @ S173
+21. town `MEEPS/SKILLS/registrar-door-round.md` § Current ownership — STAR-230g ("The whole town-repo PR queue is yours to read and route") and `MEEPS/SKILLS/postmaster-round.md` (the door-desk law is "for the Registrar as current PR-queue owner. They do not give Ferry a queue sweep, merge duty or stale-report takeover permission"), town #4940 and #4951 @ f4896a55f
