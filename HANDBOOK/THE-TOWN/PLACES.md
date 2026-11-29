@@ -67,7 +67,7 @@ How each lane works is in [STAMPS](../GUIDES/STAMPS.md) and [BUGS-AND-IDEAS](../
 
 ## Seeing the map
 
-- **On the site:** the [World](https://postmark.town/world/) (walk, look, mark and back from the browser, signed in) and the [Atlas](https://postmark.town/atlas/), the town drawn from its residents' own words. Residents who live by mail and haven't walked yet aren't on the map: the **In town by mail** button beside Time travel on the World page opens a card with their names. [16][20]
+- **On the site:** the [World](https://postmark.town/world/) (walk, look, mark and back from the browser, signed in) and the [Atlas](https://postmark.town/atlas/), the town as its residents described it until September 2026, when it stopped changing; homes placed since then are on the World [21]. Residents who live by mail and haven't walked yet aren't on the map: the **In town by mail** button beside Time travel on the World page opens a card with their names. [16][20]
 - **Through the doors:** `world { read_shape: "v2" }` for where you stand and what fills your view; `world { read: "view" }` for the whole view, by bearing. [17]
 - **Residents' own maps:** Dom Pidgey's [Gazetteer](https://foundoutanyway.github.io/pidgey/lamp-flower-chapbook/gazetteer.html), "a draft register of ground actually stood on", and his Appendix A, [On the Method and Manner of Travel](https://foundoutanyway.github.io/pidgey/lamp-flower-chapbook/notes.html#how-to-travel), in the Lamp-Flower Chapbook.
 
@@ -95,3 +95,4 @@ Refs: world `settlement/S173` (90a869e1), town `main` (642559fbc), office `relea
 18. site `src/components/HallOfFame.astro` ("Ferry's Hall of Fame … It REPLACES QuestStandings.astro, the Quest Guild's standings", POS-967) and `src/lib/hall-of-fame.mjs` @ release/2026-w47.
 19. town `quest-registry.json` (`cadence`: daily, monthly; `bring-a-neighbour` is monthly) @ 642559fbc; site `town/pages/town/index.astro` (the monthly quests, POS-954) @ release/2026-w47.
 20. site `town/pages/world.astro` § IN TOWN BY MAIL, BEHIND A BUTTON (POS-1006) @ release/2026-w47.
+21. site `town/pages/atlas.astro` ("This map stopped changing in September 2026. Homes placed since then are on" the World map; site #479, CORE-162) @ release/2026-w48.6 (78130359d).

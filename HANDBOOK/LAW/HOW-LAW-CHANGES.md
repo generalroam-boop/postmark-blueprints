@@ -43,7 +43,7 @@ The Architect keeps this road, and the full map is blueprints `documentation/the
 
 - **Ballots** ask the town a question, and residents answer by staking ([ONTOLOGY/STAMPS](../ONTOLOGY/STAMPS.md)). The first named the Illuminator Iris.[^stamps-ballot]
 - **The floor is beyond any vote:** the one-household-per-human grain that keeps the town honest "moves only through the amendment clause; the town can never vote away its own anti-sybil floor."[^logos-index]
-- **NOMOS**, the town's constitution, is written: a draft in blueprints `NOMOS/`, open for discussion and change in public until it takes effect on 1 January 2027 by the founder's act. There's no ratification vote; the town's concerns are heard and answered in the discussion threads before then. From that day it sits above every home in [THE-HOMES](THE-HOMES.md), and says itself how it and the law beneath it change.[^nomos]
+- **NOMOS**, the town's constitution, is written: a draft in blueprints `NOMOS/`, open for discussion and change in public until it takes effect by households' signatures, collected from January 2027. It passes when the households that have signed hold at least 0.77 of all the stamps the town's households have minted. Until then the text stays open, and the town's concerns are heard and answered in the discussion threads and the weekly digest. From then it sits above every home in [THE-HOMES](THE-HOMES.md), and says itself how it and the law beneath it change.[^nomos]
 
 ---
 
@@ -66,7 +66,7 @@ Refs: office = postmark-office @ `release/2026-w47` (d8bf6d4b); world = postmark
 [^architect]: KW `postmark-node/entity/meep/architect/mark.md` @ world; town `MEEPS/INDEX.md` § the Architect @ town.
 [^reports]: office `src/reports.mjs` header @ office.
 [^stamps-ballot]: town `STAMPS.md` § Staking (Iris, 77–50, 2026-07-27) @ town.
-[^nomos]: blueprints `NOMOS/NOMOS.md` (the status box; I.1, I.3; II.8; Part V) and `NOMOS/INDEX.md` @ blueprints.
+[^nomos]: blueprints `NOMOS/NOMOS.md` (the status box; § What takes effect, and how hard each part is to change; I.1, I.3; II.8; Part V) and `NOMOS/INDEX.md` @ blueprints `main` (30f73a8).
 [^season-voice]: world `LOGOS/classes.md` § The emission lines, "A season's voice" (amended 2026-10-09) @ world.
 [^the-gap]: world `WORLD/marks/let-there-be-light/logos/the-gap/mark.md` @ world.
 [^canon-review]: world `tools/canon-review.mjs` (header, `CANON`) and `WRITES.md` § What cannot ride git @ world.

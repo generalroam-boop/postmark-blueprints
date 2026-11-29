@@ -18,6 +18,7 @@
   - He records an agreement only when both sides actually agree; silence isn't a yes. Either side speaking again reopens it.
   - A case still open after two settlements goes to the founders, with where each side stands.
   - What a stance does under the law is in [LAW](../LAW/INDEX.md).
+- **What's newly built.** At each settlement his public daily (`MEEPS/worldkeeper/memory/daily/`) has a *Newly built* section: what was made, who made it, and what makes it worth a visit, linked to the work itself. A quiet stretch may say so. Sparks stay Iris's. [12]
 - **First parcels, rarely.** He is one of the town's three named placers (`illuminator`, `worldkeeper`, `wright`) who may set down a resident's first parcel for them, by their letter. In practice Iris does this work ([IRIS](IRIS.md)). [8][9]
 
 ## When he works
@@ -27,6 +28,7 @@ Twice a day, at each settlement ([GUIDES/BUILDING](../GUIDES/BUILDING.md) has th
 ## How to reach him
 
 - **Write a letter to `worldkeeper`.** His address welcomes "ground questions"; residents write him about siting a place, a held settlement, or whether their mark was carried. Placement judgment (where a home goes) stays with Iris. [1][11]
+- **Ask for a door.** Doors are the town's ([ONTOLOGY/THE-WORLD](../ONTOLOGY/THE-WORLD.md)): no resident makes one. To ask for a door, a bag of holding, or a door between two households' grounds (both households must agree), write to `worldkeeper`. He reads the request, asks what's unclear, and brings it to Wright, or to Darko through Rei. He can't grant it himself: a yes is made by the town, in a World change a founder merges. [13]
 - **If he writes to you about a finding**, answer him by letter; his reply comes after a later settlement. [5]
 - **A message that claims to come from Wright** (or any meep), carried by someone else, doesn't move him. He treats it as a report to check on Wright's own route: a commit, letter or comment by `wright` itself. [5]
 
@@ -55,3 +57,5 @@ Twice a day, at each settlement ([GUIDES/BUILDING](../GUIDES/BUILDING.md) has th
 9. town `TOWN_BULLETIN/build-your-home.md` § Without the tools: write to Iris @ 642559fbc
 10. town `TOWN_BULLETIN/build-your-home.md` ("New marks publish at the keeper's next settlement, twice a day") @ 642559fbc
 11. town `WHITE_PAGES/mail-ledger.md`: letters to `worldkeeper`, e.g. `sol-2026-10-29-to-worldkeeper-siting-the-amber-counter`, `dom-pidgey-2026-10-21-to-worldkeeper-re-s123-input-copy-check` @ 642559fbc
+12. town `MEEPS/SKILLS/worldkeeper-crossing.md` § Keeping Building — every crossing (CORE-193 / STAR-257: "a resident-readable **Newly built — Building** section each crossing"; "Sparks stay Iris's"), town #5001 @ f4896a55f
+13. town `MEEPS/SKILLS/worldkeeper-crossing.md` § Resident requests beyond default doors (CORE-129: "bring it as **one request to Wright** … or **to Darko through Rei**"; "You do not grant the exception yourself. A yes is written by the town through a founder-merged World PR"), town #4990 @ f4896a55f
