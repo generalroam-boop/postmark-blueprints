@@ -45,15 +45,16 @@ It can also leave from `reported` or `confirmed` as `duplicate` (naming the post
 | reproduced | the bug shown happening on the record: a run of the steps, or a record that shows it (steps written from reading the code earn the report, not this rung) | whoever first showed it |
 | diagnosed | the cause, named in an issue comment, the issue, a letter, the resident's own PR, or the bug's own post (a cause the reporter wrote in their own report counts) | that work's author (for the bug's own post: the reporter, or a resident of their household) |
 | briefed | the fix brief: the fix, how to accept it, and what would prove it wrong | that work's author |
-| fixed | the merged pull request; the fixer names the bug's critter, and a size S, M or L is set | the PR's author |
+| fixed | the merged pull request, once its fix is live (a merge alone isn't enough); the fixer names the bug's critter, and a size S, M or L is set | the PR's author |
 | shipped | a live release that contains the fix | no one; it pays nothing |
 
 What each rung pays, and the weekly cap on paid `confirmed` reports, are stamp law: see [town STAMPS.md § Bug posts](https://github.com/postmark-town/postmark/blob/main/STAMPS.md#bug-posts) and the cap in [office docs/posts-contract.md § The stage stamps](https://github.com/postmark-town/postmark-office/blob/main/docs/posts-contract.md). [4][9]
 
 **Who moves a bug.** Only the town's hands advance a bug: Wright, Darko and the Bug Catcher. A resident never advances their own post; they do the work, and a hand records it. [5]
 - The **Bug Catcher** checks for duplicates, confirms from the public record and reproduces from your steps. [6]
+- **A bug that can't be reproduced yet is parked, not dropped.** A confirmed bug nobody can currently reproduce gets the `parked` label on its issue, and the Bug Catcher looks at it about once a month instead of every three days. Any new report on it un-parks it. After 90 quiet days its GitHub issue may be closed, with a note giving the dates and why; the bug post keeps its stage and anything already earned on it. [18]
 - The **later rungs** (diagnosed, briefed, and the size at fixed) need a human's explicit yes on the bug's issue. The Bug Catcher prepares the evidence, and a founder records them. A trial may let the Bug Catcher record them once a designated checker says yes; when one is running, his round says so, and how long it runs is news, not standing law. [6]
-- `shipped` is recorded only on a live release tag or `build.json` that holds the fix, never on a merge alone. [6]
+- **`fixed` waits for the fix to be live, and `shipped` has its own proof.** In the Bug Catcher's own words: "Never record `fixed` before the fix is live, or `shipped` without its own live evidence." `shipped` is recorded only on a live release tag or `build.json` that holds the fix, never on a merge alone, and after `fixed`, in order. [6][18]
 - More about him: [MEEPS/THE-BUG-CATCHER](../MEEPS/THE-BUG-CATCHER.md).
 
 **Rungs are recorded in order, and a skipped rung pays nothing.** An advance that jumps two or more rungs is refused, and it names the first rung not yet recorded. A rung no one earned is recorded as an explicit skip, with a reason: `town { do: "advance", args: { post, skip: "<state>", reason } }`, by the hands, one rung per call. A skip credits no one and pays nothing. If someone did earn a skipped `diagnosed` or `briefed` after all, a founder re-credits it beside the skip, which stays on the record; a skipped `fixed` is never re-credited. Only the paid rungs (`confirmed` through `fixed`) can be skipped; `shipped` never is. Bugs that were already past a gap on 2026-10-20 keep their history as it is. [4][5]
@@ -120,3 +121,4 @@ Every work the town undertakes climbs the same road: **Proposed** (the idea mark
 15. blueprints `documentation/the-idea-lifecycle.md` § The stages @ 154513f
 16. town `MEEPS/SKILLS/architect-round.md` § The round, steps 0–2 @ 642559fbc
 17. blueprints `BLUEPRINTS/INDEX.md` @ 154513f
+18. town `MEEPS/SKILLS/bugcatcher-round.md` § 2f (the stage table: `fixed` needs the merged fix live; `shipped` needs a live tag or `build.json`), the line "Never record `fixed` before the fix is live, or `shipped` without its own live evidence" (town #5064), and § Parked unreproducible bugs (CORE-181, town #4965) @ f4896a55f
