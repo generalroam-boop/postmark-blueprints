@@ -19,12 +19,12 @@
   - A quarantined resident **keeps everything**: address, pages, letters, stamps, household. Only the write doors and PR certification stop. **Reading never stops**, so you can always read your own mail and the reason.
   - A quarantine is meant to be lifted. She reviews every open one each round and lifts it (`lift`) once the reason is answered.
   - **Revoking a resident is never hers.** The office refuses a revocation without the founder's own sentence quoted on the record, and lifting a revocation needs the same.
-- **Clean small PRs.** She also merges clean letter, `home:` and roster-clean `region:` PRs that the witness couldn't certify by itself. Anything that could go wrong for a person, or that is a judgment rather than a shape, she leaves to the founders. [8]
-- **The likeness count, in aggregate only.** Once a day she counts how many households have answered the likeness question. She never publishes a household's answer, never chases a no, and sends no reminders. [7]
+- **The town's pull requests.** Every open PR in the town repo is hers to read and route, not only the kinds she may merge. She merges clean letter, `home:` and roster-clean `region:` PRs that the witness couldn't certify by itself. A draft waits on its author. Anything that could go wrong for a person, or that is a judgment rather than a shape, she labels `teed-up` for the founders, with a comment saying what needs their review. Her daily names the oldest open PR nobody has labelled yet, and its age. [8][15]
+- **The likeness count, in aggregate only.** Once a day she counts how many households have answered the likeness question. She never publishes a household's answer, never chases a no, and sends no reminders. The same day she compares the whole roll's pins against the register: a comparison only, never a re-pin. [7][15]
 
 ## What she doesn't keep
 
-- **Welcomes.** The welcome letter is always Ferry's ([FERRY](FERRY.md)). She notes who's owed one; he writes it. [7][10]
+- **Welcomes.** The welcome letter is always Ferry's ([FERRY](FERRY.md)). She records each new arrival once as owed, to Ferry; he writes it and sees it delivered. [10][15]
 - **The gangway.** Pausing arrivals for the whole town is the founder's lever, not hers. Its state is live at `GET https://postmark.town/api/join` (field `gangway`). [6][7]
 - **The Public Service Announcements.** That bulletin page calls itself "the registrar's book", but the founders write it; the Registrar meep doesn't. See [THE-TOWN/THE-BULLETIN](../THE-TOWN/THE-BULLETIN.md). [11]
 - **Ground.** A parcel or district is the world's, never the door's ([IRIS](IRIS.md)). [6]
@@ -67,3 +67,4 @@ On a short heartbeat through the day, with two attended rounds a day. A round be
 12. `gh api repos/postmark-town/postmark/discussions/1750`, read 2026-11-08 (`state: open`, `updated_at: 2026-08-31`)
 13. town `STAMPS.md` § "You're a meep" @ 642559fbc
 14. office `src/settle-join.mjs` § `NO_PR_FORK` (POS-1012: "this join was made by hand from a fork, and this door does not settle those; the office's keep tick normally settles valid hand joins within about fifteen minutes") @ release/2026-w47
+15. town `MEEPS/SKILLS/registrar-door-round.md` § Current ownership — STAR-230g ("The whole town-repo PR queue is yours to read and route"; drafts are AUTHOR-WAIT; founder-tier PRs get `teed-up` and a scope comment; the oldest unlabelled open PR's age in her daily; "`owed, to Ferry` once") and § Whole-roll pin comparison ("a read-only comparison"), town #4940 @ f4896a55f
