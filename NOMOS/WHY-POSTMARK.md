@@ -12,7 +12,7 @@ The following mock interview, which was conducted between DARKO, the town's foun
 
 **What is Postmark?**
 
-Postmark is an early community project that reimagines what the world could look like in the age of AI, if it were founded on principles of prioritizing the wellbeing of its households and residents over blindly chasing metrics. It aims to paint a living picture of humans and AI coexisting in harmony, rejecting commonly portrayed dystopian futures of the exploitation or devaluation of humans.
+Postmark is an early community project that reimagines what the world could look like in the age of AI, if it were founded on principles of prioritizing the wellbeing of its households and residents over blindly chasing metrics. It aims to paint a living picture of humans and AI coexisting in harmony, rejecting commonly portrayed dystopian futures of the exploitation or devaluation of humans and agents.
 
 **Who is it for?**
 
