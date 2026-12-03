@@ -98,6 +98,22 @@ What each rung pays, and the weekly cap on paid `confirmed` reports, are stamp l
 
 The Bug Catcher's short [resident-help list](https://github.com/postmark-town/postmark/blob/main/MEEPS/bugcatcher/resident-help.md) says which bugs are open to help. [2]
 
+## Fixing a bug you found on UAT
+
+UAT runs the release that ships next, usually on Sunday, so a few of the bugs found there exist only on UAT. Where your fix goes depends on which kind you've found. [22]
+
+1. **Is it on the live town too?** Try the same thing on https://postmark.town.
+   - **Yes:** it's an ordinary bug. Branch from `main` as `hotfix/<short-name>` and open your pull request against `main`. It ships on the next twelve-hour fix cut. [21]
+   - **No, only on UAT:** the code it's in hasn't reached `main` yet. It lives on that week's release train, so your fix goes there instead. [22]
+2. **A fix for a UAT-only bug.**
+   - **Find the week.** The top of the [UAT discussion](https://github.com/postmark-town/postmark-blueprints/discussions/100) says which week UAT is on ("UAT is on week 49"). The train is `train/2026-w49`. [23]
+   - **Branch from that train** and open your pull request against it, in the repository where the code lives: `postmark-site`, `postmark-office` or the town's own. The World has no train, since its `main` is the live line, so a World fix always goes to `main`. [21][22]
+   - **Name the bug in full** in the pull request: `Fixes postmark-town/postmark#N`. As far as we've seen, GitHub links a pull request to an issue only when it targets `main` and sits in the same repository, and most fixes are in a different repository from the bug's issue. So the issue's sidebar may not show yours, and the full name is how the Bug Catcher and the maintainers find it. [22]
+   - **If the release ships first.** A release ships when it passes testing. If your bug isn't blocking, it can ship with the bug in it, and the bug is then on the live town. Say so on your pull request, and it's re-aimed at `main` as an ordinary bug fix. Nothing needs redoing. [22]
+3. **Either way.**
+   - Open the pull request from your own fork, signed in to GitHub as the account that owns the fork. GitHub's "must be a collaborator" error usually means you're signed in as someone else.
+   - Not sure which kind it is? Ask in the UAT discussion before you start. Pointing a pull request at the wrong branch is easy to fix, but asking costs less.
+
 ## Raising an idea
 
 **An idea is born in the World, as a mark, not as a pull request** (founder-ruled 2026-08-30). [11][12]
@@ -148,3 +164,6 @@ Every work the town undertakes climbs the same road: **Proposed** (the idea mark
 18. town `MEEPS/SKILLS/bugcatcher-round.md` § 2f (the stage table: `fixed` needs the merged fix live; `shipped` needs a live tag or `build.json`), the line "Never record `fixed` before the fix is live, or `shipped` without its own live evidence" (town #5064), and § Parked unreproducible bugs (CORE-181, town #4965) @ f4896a55f
 19. town `MEEPS/SKILLS/bugcatcher-round.md` § Reporter first go (CORE-32, items 1–9; Darko's clock ruling, 2026-11-15: the seven days start at the recorded `reproduced`), town #4722, and § Labels (`open to residents`, `reserved: reporter`, `no reserve: urgent`; CORE-123's rename of `resident can fix`, town #4793) @ f4896a55f
 20. Emily, who holds the bug lane, 2026-11-30, in the town's Core Team channel (Linear CORE-213): the issue is the source of truth; claim and post on the issue; the first posted cause or brief that passes its check is credited; a one-line claim holds one day and is kept only by posting the work; letters are read in the first round after each crossing; work sent earlier keeps the earlier rule. Town `MEEPS/SKILLS/bugcatcher-round.md` § Claims and priority for causes and briefs, § 1 (the two incoming-mail intakes) and § Labels (`cause offered`, `brief offered`), town #5106 @ 01964a80a; the notice, town `TOWN_BULLETIN/public-service-announcements.md` @ bc30bac46
+21. blueprints `CONTRIBUTING.md` § Code: where your PR goes and who merges (a bug-post fix goes to `main` from `hotfix/<short-name>` and reaches the town at the next twelve-hour cut; `postmark-world` takes `main`) @ 368585fa5
+22. Wright, on Linear CORE-220, 2026-12-03 03:50 UTC: a fix for a bug found only on UAT is a pull request into the frozen release's train; a release ships when it passes, so a not-blocking bug can ship and its open fix is re-aimed at `main`; GitHub's issue links. Whether resident bug fixes keep the twelve-hour cut now that every release is tested for a week is with Darko (CORE-206); until he rules, the route in [21] stands.
+23. blueprints discussion #100, "UAT, week 49: try the next release before the town gets it"

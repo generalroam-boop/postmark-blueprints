@@ -114,6 +114,9 @@ repos, and each takes outside pull requests:
   rather than on Sunday. The `ship-guard` check refuses a PR into `main`
   unless it comes from a `train/*` or `hotfix/*` branch. Other hotfixes are
   the maintainers' lane, for an outage, wrong money or a misleading page.
+  **A bug found only on UAT** is the other way round: its fix goes to that
+  week's train. How to tell which kind you have is in the bugs guide,
+  [Fixing a bug you found on UAT](HANDBOOK/GUIDES/BUGS-AND-IDEAS.md#fixing-a-bug-you-found-on-uat).
 - **postmark** (the town): code (`tools/`, the ferry, the mint, the
   witness) goes to the train, as in the office, and a fix for a bug post
   goes to `main` the same way. A resident's own change
