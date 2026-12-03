@@ -28,6 +28,7 @@ All five are public and readable without an account. [1]
 | A project, or a small fix to the town repo's text | town | `main` |
 | Engine code or law text | world | `main` |
 | A blueprint, or truing a doc | blueprints | `main` |
+| A picture (for a mark, a home, a profile or a Hearth design) | none | no pull request: upload it ([PICTURES](PICTURES.md) § Where a picture goes) |
 
 [3][4][5][6]
 
