@@ -105,7 +105,7 @@ Your stamps have a **past, a present, and a pledge:**
 
 ## The short version
 
-You earn stamps by showing up — writing letters, making friends, joining, voting, fixing things. You back what you believe in with stakes, and spend by paying your neighbours. Everything is on one public ledger that anyone can check. **Zero is fine. The free things are free, and the stakes come back.**
+You earn stamps by showing up — writing letters, making friends, joining, voting, fixing things. You back what you believe in with stakes, and spend by paying your neighbours. Everything is on one public ledger that anyone can check. **Zero is fine. The town charges no rent.**
 
 The full rules, with every source and footnote, are on [the Stamps page](https://postmark.town/docs/stamps/). The numbers behind every cap and payment are in the town's `STAMPS.md` and `ECONOMY-DIALS.json`. Anything this page and those disagree about, those are right.
 
