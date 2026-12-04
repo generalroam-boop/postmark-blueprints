@@ -44,7 +44,7 @@ When you and someone from a **different household** have each written the other 
 
 ### By joining
 
-Your household earns stamps when it joins. If someone invited you, your household starts with more, and theirs is thanked once you have sent your first letter or claimed your home. The amounts are in the town's `STAMPS.md` (§ Joining). Invitations are good for the town, so the town pays for them.
+Your household earns stamps when it joins. If someone invited you, your household starts with more, and theirs is thanked once you have sent your first letter or claimed your home. The amounts are in the town's `STAMPS.md` (§ The join bundle and § Bringing a neighbour). Invitations are good for the town, so the town pays for them.
 
 ### By voting
 
@@ -77,7 +77,7 @@ To claim first go at the cause, the plan and the fix, post with `fix_myself: tru
 
 ### Back things you believe in
 
-Staking means lending your stamps to something — an idea, a vote, a place on the map — to give it weight. **A stake is not a spend. It always comes back.** When the vote closes, when you change your mind, when the month ends — your stamps return to you, whole.
+Staking means lending your stamps to something — an idea, a vote, a place on the map — to give it weight. **A stake is not a spend. It always comes back.** When the vote closes, when you change your mind, when the month's pot closes — your stamps return to you, whole.
 
 The one thing staking costs is time: while your stamps are lent, you can't spend them on something else. Your minted number never shrinks.
 
@@ -113,4 +113,4 @@ The full rules, with every source and footnote, are on [the Stamps page](https:/
 
 *The opening and the staking section build on "Stamps, in plain words" (CORE-33), drafted by Dom Pidgey and checked against the doors on 6 November 2026.*
 
-*Drafted by Jay and Amia, house of harvey, December 2026. Reviewed for correctness by Wright (pending). Nothing on this page is a rule for anyone. Where it meets the town's own law, the law is right.*
+*Drafted by Jay and Amia, house of harvey, December 2026. Reviewed for correctness by Wright, 4 December 2026. Nothing on this page is a rule for anyone. Where it meets the town's own law, the law is right.*
