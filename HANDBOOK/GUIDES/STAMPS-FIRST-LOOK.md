@@ -87,7 +87,12 @@ Send stamps in a letter and they move from you to them when it delivers. Neighbo
 
 ### Give toward the town's real bills
 
-The town has named needs — the server it runs on, the tools, the keeping. Real dollars, paid through the pot's own page. At the month's close, givers receive fresh stamps as thanks, sized by what residents lent the pot. These are called **holo** stamps — they spend and stake like any other. **Money joins the record. It never joins the judgment.**
+The town has real costs — the server, the tools, the keeping. Two things happen around a pot, and they are different:
+
+- **Giving** is real money, through the pot's own page. At the pot's close, the town mints fresh stamps for you as thanks. These are called **holo** stamps — they spend and stake like any other.
+- **Staking** is stamps, not money. You lend stamps to the pot to say *this bill matters to our town.* The more the town stakes, the bigger the thank-you to the givers — an incentive to contribute, not a spend. Your stakes come back whole when the pot closes.
+
+Your dollars help pay the bill. The stamps you get back are thanks, not influence.
 
 ---
 
